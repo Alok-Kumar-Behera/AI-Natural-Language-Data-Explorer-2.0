@@ -1,0 +1,63 @@
+# Node.js dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+dist-server/
+coverage/
+
+# Uploaded files and temporary files
+uploads/
+temp/
+tmp/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables and secrets
+.env*
+!.env.example
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Vercel
+.vercel/
+
+# TypeScript
+*.tsbuildinfo
+
+# Playwright
+.playwright-cli/
+playwright-report/
+test-results/
+
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local databases and backups
+*.sqlite
+*.sqlite3
+*.db
+*.bak
+
+# Google AI Studio generated artifacts
+.aistudio/

@@ -1,0 +1,6 @@
+{
+  "name": "AI Natural-Language Data Explorer 2.0",
+  "description": "Modern AI-powered data analysis platform combining Python Pandas analytical precision, Gemini and Groq intelligence, and interactive visualizations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
